@@ -14,7 +14,7 @@ We have maybe an hour of agenda followed by Hack Portland's signature hanging ou
 * Share opportunities and resources to grow the community
 
 ## Resources
-* Hack Portland Slack.  Click [here](https://hack-portland.slack.com/join/shared_invite/enQtMzY2MDk1ODIwNzQzLWJjMzkwMGRmZTAxNWNmZmQwZmEzZTI1YTlkMzk2MGY4ODVkZmNkM2RiZWIzZjQxOTUxNWQ0M2NlZjkwNjBhMzk) to request to join. 
+* Hack Portland Slack.  Click [here](https://hack-portland.slack.com/join/shared_invite/enQtMzY2MDk1ODIwNzQzLWJjMzkwMGRmZTAxNWNmZmQwZmEzZTI1YTlkMzk2MGY4ODVkZmNkM2RiZWIzZjQxOTUxNWQ0M2NlZjkwNjBhMzk) to request to join the group. 
 * The Python web site. New projects should use Python 3 for development.
 * The Boston Python User Group. With 8K active members, its a vibrant group.
 * Python Bytes Podcast. A weekly podcast on Python news.
